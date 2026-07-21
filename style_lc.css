@@ -177,6 +177,12 @@ footer {
     margin-top: 40px;
 }
 
+/* Ensure contact section can always be scrolled to */
+#contact {
+    min-height: 100vh;
+    scroll-margin-top: 20px;
+}
+
 /* Mobile Responsive */
 @media (max-width: 768px) {
 
